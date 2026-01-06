@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Scripts & Executors | Fatality</title>
+    <link rel="icon" type="image/png" href="gameimage.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">Fatality v5</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html" class="active"><i class="fas fa-code"></i> Scripts</a>
+            <a href="obfuscator.html"><i class="fas fa-shield-alt"></i> Obfuscator</a>
+            <a href="reviews.html"><i class="fas fa-star"></i> Reviews</a>
+        </div>
+        <div class="nav-right">
+            <a href="https://discord.gg/VnhdGfRq" target="_blank" class="discord-btn">
+                <i class="fab fa-discord"></i> Discord
+            </a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="page-header">
+            <h1>Script Library</h1>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search scripts by game name..." onkeyup="searchScripts()">
+            </div>
+        </header>
+
+        <div class="scripts-grid">
+            <!-- Script Card 1 -->
+            <div class="script-card">
+                <div class="card-image-container">
+                    <img src="gameimage.png" alt="Counter Blox" class="card-image">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <h3>Fatality - Counter Blox</h3>
+                            <span class="game-name">Counter Blox</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats">
+                            <span><i class="fas fa-user"></i> Webpma</span>
+                        </div>
+                        <div class="tags">
+                            <span class="tag">Free</span>
+                            <span class="tag">OP</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="copy-btn" onclick="copyScript('script.txt', this)">
+                            <i class="fas fa-copy"></i> Copy Script
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Script Card 2 -->
+            <div class="script-card">
+                <div class="card-image-container">
+                    <img src="dontgetcrushedby67.png" alt="Dont Get Crushed By 67" class="card-image">
+                </div>
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <h3>Fatality - Dont Get Crushed By 67</h3>
+                            <span class="game-name">Dont Get Crushed By 67</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="stats">
+                            <span><i class="fas fa-user"></i> Webpma</span>
+                        </div>
+                        <div class="tags">
+                            <span class="tag">Free</span>
+                            <span class="tag">OP</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="copy-btn" onclick="copyScript('FatalityPremium.lua', this)">
+                            <i class="fas fa-copy"></i> Copy Script
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+    <footer>
+        &copy; 2025 Fatality v5. All rights reserved.
+    </footer>
+</body>
+</html>
